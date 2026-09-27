@@ -15,8 +15,8 @@ name: Jimmy80/Kapitostes
 github: kapi21
 location: Badajoz, Spain
 focus: [radios Android, retrocomputing, herramientas pequeñas]
-stack: Python · Java · JavaScript · Android
-now: OpenRadioFM · SINTAXIA
+stack: Python · Java · JavaScript · TypeScript · Android
+now: ClimaDesk · LISTIA · OpenRadioFM
 ```
 
 - Trabajo sobre hardware real: radios Android de coche (MT8163, K706 y similares) y máquinas retro.
@@ -27,6 +27,9 @@ now: OpenRadioFM · SINTAXIA
 
 - **[OpenRadioFM](https://github.com/kapi21/OpenRadioFM)** — Mods y herramientas para radios Android (MT8163, K706, MTK8259, QS NWD).
 - **[SINTAXIA](https://github.com/kapi21/SINTAXIA)** — Motor de aventura de texto con IA para Amstrad CPC.
+- **[ClimaDesk](https://github.com/kapi21/ClimaDesk)** — Kiosk Android: reloj y clima autónomo con Open-Meteo (GPS o ciudad).
+- **[LISTIA](https://github.com/kapi21/LISTIA)** — PWA de lista de la compra.
+- **[ArcadeKeep](https://github.com/kapi21/ArcadeKeep)** — Biblioteca, colección e inventario de sistemas clásicos.
 - **[GORILAPP](https://github.com/kapi21/GORILAPP)** — Tracker de entreno en el gym.
 - **[Open_VHS](https://github.com/kapi21/Open_VHS)** — Vídeo moderno a estética VHS de los 80, pensado para Trinitron 4:3.
 
@@ -35,6 +38,7 @@ now: OpenRadioFM · SINTAXIA
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
