@@ -33,7 +33,7 @@ now: Operation Alexandra MD · Mega EverDrive PRO Manager · NowPlaying-Recalbox
 
 ### 📻 Radios Android
 
-- **[OpenRadioFM](https://github.com/kapi21/OpenRadioFM)** — Mods y herramientas para radios Android de coche (MT8163, K706, MTK8259, QS NWD). · [web](https://kapi21.github.io/OpenRadioFM/)
+- **[OpenRadioFM](https://github.com/kapi21/OpenRadioFM)** — App de radio FM para radios Android de coche, con RDS completo y logos de emisoras (MT8163/MT8768, K706, MTK8259, NWD, FYT/Teyes). · [web](https://kapi21.github.io/OpenRadioFM/)
 - **[ClimaDesk](https://github.com/kapi21/ClimaDesk)** — Kiosk Android: reloj y clima autónomo con Open-Meteo (GPS o ciudad).
 
 ### 🕹️ Retro
