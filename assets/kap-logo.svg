@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="KAP Logo">
+  <!-- Fondo oscuro estilo GitHub -->
+  <rect width="512" height="512" fill="#0D1117"/>
+
+  <!-- Pines izquierdos (SOIC-8) -->
+  <g fill="#E6EDF3">
+    <path d="M96 178 H114 V172 H135 V198 H114 V192 H96 Z"/>
+    <path d="M96 225 H114 V219 H135 V245 H114 V239 H96 Z"/>
+    <path d="M96 272 H114 V266 H135 V292 H114 V286 H96 Z"/>
+    <path d="M96 319 H114 V313 H135 V339 H114 V333 H96 Z"/>
+  </g>
+
+  <!-- Pines derechos (SOIC-8) -->
+  <g fill="#E6EDF3">
+    <path d="M377 172 H398 V178 H416 V192 H398 V198 H377 Z"/>
+    <path d="M377 219 H398 V225 H416 V239 H398 V245 H377 Z"/>
+    <path d="M377 266 H398 V272 H416 V286 H398 V292 H377 Z"/>
+    <path d="M377 313 H398 V319 H416 V333 H398 V339 H377 Z"/>
+  </g>
+
+  <!-- Cuerpo exterior del chip con muesca DIP superior -->
+  <path d="M140 140 H236 A20 20 0 0 0 276 140 H372 V372 H140 Z"
+        fill="none" stroke="#00FF66" stroke-width="10" stroke-linejoin="miter"/>
+
+  <!-- Trazo interior abierto con pads circulares -->
+  <path d="M210 162 H162 V350 H350 V162 H302"
+        fill="none" stroke="#00FF66" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <circle cx="217" cy="162" r="7" fill="#0D1117" stroke="#00FF66" stroke-width="5"/>
+  <circle cx="295" cy="162" r="7" fill="#0D1117" stroke="#00FF66" stroke-width="5"/>
+
+  <!-- Monograma geométrico KAP (trazado vectorial sin dependencias de fuente) -->
+  <g fill="#E6EDF3">
+    <!-- K -->
+    <path d="M182 220 H196 V253 L217 220 H232 L209 255 L233 296 H217 L199 264 L196 268 V296 H182 Z"/>
+    <!-- A -->
+    <path fill-rule="evenodd" d="M248 220 H266 L278 232 V296 H264 V270 H250 V296 H236 V232 Z M250 234 V257 H264 V234 Z"/>
+    <!-- P -->
+    <path fill-rule="evenodd" d="M288 220 H319 L330 231 V257 L319 268 H302 V296 H288 Z M302 233 V255 H316 V233 Z"/>
+  </g>
+</svg>

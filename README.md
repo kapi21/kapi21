@@ -4,7 +4,11 @@
 
 **Maker · Android head units · retro computing**
 
-<img src="assets/kapitostes.jpg" alt="Kapitostes" width="320" />
+<p align="center">
+  <img src="assets/kapitostes.jpg" alt="Kapitostes" height="320" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/kap-logo.svg" alt="KAP Logo" height="320" />
+</p>
 
 </div>
 
